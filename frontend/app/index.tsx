@@ -119,13 +119,15 @@ export default function HomeScreen() {
       <View style={styles.inputContainer}>
         <TextInput 
           style={styles.input}
-          placeholder="Nueva tarea"
+          placeholder={editingId ? 'Editando título' : 'Título de la tarea'}
+          placeholderTextColor={editingId ? "#28a745" : "#999"}
           value={newTaskTitle}
           onChangeText={setNewTaskTitle}
         />
         <TextInput 
           style={styles.input}
-          placeholder="Descripción"
+          placeholder={editingId ? "Editando descripción" : "Descripción"}
+          placeholderTextColor={editingId ? "#28a745" : "#999"}
           value={newDescription}
           onChangeText={setNewDescription}
         />
